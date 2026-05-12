@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maison de la Barbe</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,700&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header id="header">
+  <div class="container header-container">
+    <div class="logo">
+      <i class="fas fa-scissors"></i>
+      Maison de la<span>Barbe</span>
+    </div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="#home" class="active">Início</a></li>
+        <li><a href="#services">Serviços</a></li>
+        <li><a href="#team">Equipe</a></li>
+        <li><a href="#scheduling">Agendar</a></li>
+        <li><a href="#location">Localização</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <!-- Foto de fundo de barbearia -->
+  <div class="hero-bg"></div>
+  <div class="hero-overlay-dark"></div>
+  <div class="hero-overlay-vignette"></div>
+  <div class="hero-grain"></div>
+
+  <!-- Texto lateral decorativo -->
+  <div class="hero-side-text">
+    <div class="hero-side-line"></div>
+    <span>Est. 1986 · Brasília</span>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>Aberto Hoje · 09:00 – 20:00</span>
+    </div>
+
+    <h1>
+      Maison de la<br><em><span class="accent">Barbe</span></em>
+    </h1>
+
+    <div class="hero-divider">
+      <i class="fas fa-cut hero-divider-icon"></i>
+    </div>
+
+    <p class="hero-text">
+      Onde cada detalhe importa. Tradição e maestria em cada visita — porque você merece o melhor.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#scheduling" class="btn btn-primary">
+        <i class="fas fa-calendar-check"></i> Agendar Agora
+      </a>
+      <a href="#services" class="btn btn-outline">
+        <i class="fas fa-scissors"></i> Ver Serviços
+      </a>
+    </div>
+  </div>
+
+  <!-- Estatísticas flutuantes -->
+  <div class="hero-stats">
+    <div class="hero-stat-item">
+      <span class="hero-stat-number">30+</span>
+      <span class="hero-stat-label">Anos de Tradição</span>
+    </div>
+    <div class="hero-stat-item">
+      <span class="hero-stat-number">4.7★</span>
+      <span class="hero-stat-label">Avaliação</span>
+    </div>
+    <div class="hero-stat-item">
+      <span class="hero-stat-number">8k+</span>
+      <span class="hero-stat-label">Clientes</span>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-down">
+    <a href="#about">
+      <div class="scroll-line"></div>
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== SERVIÇOS ===================== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-subtitle">O que oferecemos</p>
+      <h2 class="section-title on-dark">Nossos <strong>Serviços</strong></h2>
+      <span class="section-line"></span>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-cut"></i></div>
+        <h3>Corte Clássico</h3>
+        <p>Corte tradicional com acabamento impecável. Inclui lavagem, secagem e finalização com produtos premium.</p>
+        <div class="service-price">
+          <span class="price">R$ 65</span>
+          <span class="duration">45 min</span>
+        </div>
+        <a href="#scheduling" class="btn btn-primary btn-sm btn-full">Agendar</a>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.1s">
+        <div class="service-icon"><i class="fas fa-male"></i></div>
+        <h3>Barba Completa</h3>
+        <p>Modelagem e hidratação da barba com toalha quente, navalha e óleos essenciais artesanais.</p>
+        <div class="service-price">
+          <span class="price">R$ 55</span>
+          <span class="duration">35 min</span>
+        </div>
+        <a href="#scheduling" class="btn btn-primary btn-sm btn-full">Agendar</a>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.2s">
+        <div class="service-icon"><i class="fas fa-crown"></i></div>
+        <h3>Pacote Royal</h3>
+        <p>A experiência completa: corte + barba + hidratação + massagem craniana + bebida de cortesia.</p>
+        <div class="service-price">
+          <span class="price">R$ 110</span>
+          <span class="duration">90 min</span>
+        </div>
+        <a href="#scheduling" class="btn btn-primary btn-sm btn-full">Agendar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EQUIPE ===================== -->
+<section class="team" id="team">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-subtitle">Conheça os Mestres</p>
+      <h2 class="section-title on-dark">Nossa <strong>Equipe</strong></h2>
+      <span class="section-line"></span>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-image">
+          <img src="eu.jpeg" alt="Pedro Lucas">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#scheduling"><i class="fas fa-calendar"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>Pedro Lucas</h3>
+          <p class="role">Hairdresser</p>
+          <p class="team-desc">Especialista em cortes clássicos (modcut, fringe cut, undercut, middle part, etc.)</p>
+          <div class="team-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span>5.0</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal" style="transition-delay:0.1s">
+        <div class="team-image">
+          <img src="dudu.jpeg" alt="Eduardo Santana">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#scheduling"><i class="fas fa-calendar"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>Eduardo Santana</h3>
+          <p class="role">Senior Barber</p>
+          <p class="team-desc">Mestre em barba e navalha. Transforma qualquer tipo de pelo com maestria.</p>
+          <div class="team-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            <span>4.9</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal" style="transition-delay:0.2s">
+        <div class="team-image">
+          <img src="jp.jpeg" alt="João Pedro">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#scheduling"><i class="fas fa-calendar"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>João Pedro</h3>
+          <p class="role">Barber &amp; Stylist</p>
+          <p class="team-desc">Especializado em cortes modernos e coloração masculina de vanguarda.</p>
+          <div class="team-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span>4.8</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal" style="transition-delay:0.3s">
+        <div class="team-image">
+          <img src="callie.jpg" alt="Ana Carolina">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#scheduling"><i class="fas fa-calendar"></i></a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h3>Ana Carolina</h3>
+          <p class="role">Junior Barber</p>
+          <p class="team-desc">Jovem talento com técnicas contemporâneas e olhar artístico apurado.</p>
+          <div class="team-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            <span>4.7</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AGENDAMENTO ===================== -->
+<section class="scheduling" id="scheduling">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-subtitle">Reserve sua Hora</p>
+      <h2 class="section-title on-dark">Agendar <strong>Horário</strong></h2>
+      <span class="section-line"></span>
+    </div>
+    <div class="scheduling-wrapper">
+      <div class="booking-form reveal" id="bookingForm">
+        <div class="booking-form-header">
+          <h3>Preencha os dados</h3>
+          <p>Retornaremos para confirmar em até 30 minutos</p>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label><i class="fas fa-user"></i> Nome completo</label>
+            <input type="text" placeholder="Seu nome">
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-phone"></i> WhatsApp</label>
+            <input type="tel" placeholder="(11) 99999-9999">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label><i class="fas fa-cut"></i> Serviço</label>
+            <select>
+              <option value="">Selecione um serviço</option>
+              <option>Corte Clássico — R$ 65</option>
+              <option>Barba Completa — R$ 55</option>
+              <option>Pacote Royal — R$ 110</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-user-tie"></i> Barbeiro</label>
+            <select>
+              <option value="">Qualquer disponível</option>
+              <option>Pedro Lucas</option>
+              <option>Eduardo Santana</option>
+              <option>Enzo Daniel</option>
+              <option>Iago</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label><i class="fas fa-calendar"></i> Data</label>
+            <input type="date">
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-clock"></i> Horário</label>
+            <select>
+              <option value="">Selecione</option>
+              <option>09:00</option><option>09:30</option><option>10:00</option>
+              <option>10:30</option><option>11:00</option><option>14:00</option>
+              <option>14:30</option><option>15:00</option><option>16:00</option>
+              <option>17:00</option><option>18:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group full-width">
+            <label><i class="fas fa-comment"></i> Observações (opcional)</label>
+            <textarea placeholder="Alguma preferência especial? Nos conte..."></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary btn-large" onclick="showConfirmation()">
+            <i class="fas fa-calendar-check"></i> Confirmar Agendamento
+          </button>
+          <p class="form-note"><i class="fas fa-lock"></i> Seus dados estão protegidos e seguros</p>
+        </div>
+      </div>
+
+      <div class="booking-confirmation hidden" id="bookingConfirmation">
+        <div class="confirmation-icon"><i class="fas fa-check-circle"></i></div>
+        <h3>Agendamento Solicitado!</h3>
+        <div class="confirmation-details">
+          <p><span>Serviço</span><strong>Pacote Royal</strong></p>
+          <p><span>Barbeiro</span><strong>Ricardo Silva</strong></p>
+          <p><span>Data</span><strong>Amanhã, 15:00</strong></p>
+          <p><span>Status</span><strong style="color:#4caf7d">Pendente confirmação</strong></p>
+        </div>
+        <p class="confirmation-msg">Entraremos em contato via WhatsApp em até 30 minutos para confirmar.</p>
+        <button class="btn btn-primary" onclick="showForm()">
+          <i class="fas fa-plus"></i> Novo Agendamento
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LOCALIZAÇÃO — MAPA FULLWIDTH ===================== -->
+<section class="location" id="location">
+  <!-- Painel de informações à esquerda -->
+  <div class="location-panel">
+    <div class="section-header reveal-left">
+      <p class="section-subtitle">Onde estamos</p>
+      <h2 class="section-title on-dark">Nossa <strong>Localização</strong></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="location-info">
+      <div class="location-item reveal-left" style="transition-delay:0.05s">
+        <div class="location-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="location-item-content">
+          <h4>Endereço</h4>
+          <p>Sindicato dos Contadores do Distrito Federal, Setor Comercial Sul Q. 6 Bloco A Edifício Arnaldo Villares<br> 311/312 - Asa Sul, Brasília - DF <br> 70324-900</p>
+        </div>
+      </div>
+      <div class="location-item reveal-left" style="transition-delay:0.1s">
+        <div class="location-item-icon"><i class="fas fa-clock"></i></div>
+        <div class="location-item-content">
+          <h4>Horário de Funcionamento</h4>
+          <p>Seg–Sex: 09:00 – 20:00<br>Sábado: 09:00 - 18:00 · Dom: Fechado</p>
+        </div>
+      </div>
+      <div class="location-item reveal-left" style="transition-delay:0.15s">
+        <div class="location-item-icon"><i class="fas fa-phone"></i></div>
+        <div class="location-item-content">
+          <h4>Contato</h4>
+          <p><a href="tel:+556133334444">(61) 3333-4444</a><br><a href="https://wa.me/5561999994444">WhatsApp: (61) 99999-4444</a></p>
+        </div>
+      </div>
+      <div class="location-item reveal-left" style="transition-delay:0.2s">
+        <div class="location-item-icon"><i class="fas fa-subway"></i></div>
+        <div class="location-item-content">
+          <h4>Como Chegar</h4>
+          <p>Qualquer ônibus via W3 Sul. Estacionamento conveniado na rua.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mapa fullwidth -->
+  <div class="map-container">
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d807.080174382068!2d-47.889620546693244!3d-15.79646781218419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1778530755743!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d403.5404914371116!2d-47.89043493715081!3d-15.79626492994874!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a3ae665464fb7%3A0x29d89d9adf83e13f!2sSenac%20Ennius%20Muniz!5e0!3m2!1spt-BR!2sbr!4v1778530833634!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <!-- Pin decorativo -->
+    <div class="map-pin-overlay">
+      <div class="map-pin"><i class="fas fa-scissors"></i></div>
+      <div class="map-pin-shadow"></div>
+    </div>
+    <!-- Botão "Como chegar" -->
+    <div class="map-cta">
+      <a href="https://maps.google.com" target="_blank">
+        <i class="fas fa-directions"></i> Como Chegar
+      </a>
+    </div>
+  </div> 
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-subtitle">Fale Conosco</p>
+      <h2 class="section-title on-dark">Envie uma <strong>Mensagem</strong></h2>
+      <span class="section-line"></span>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label><i class="fas fa-user"></i> Nome</label>
+          <input type="text" placeholder="Seu nome completo" required>
+        </div>
+    <div class="form-group">
+          <label><i class="fas fa-phone"></i> Telefone</label>
+          <input type="tel" placeholder="(61) 99999-9999" required>
+    </div>
+        <div class="form-group">
+          <label><i class="fas fa-envelope"></i> E-mail</label>
+          <input type="email" placeholder="seu@email.com" required>
+        </div>
+        <div class="form-group" style="grid-column: 1 / -1">
+          <label><i class="fas fa-comment"></i> Mensagem</label>
+          <textarea rows="5" placeholder="Como podemos ajudar?"></textarea>
+        </div>
+        <div style="grid-column: 1 / -1; text-align: center; padding-top: 10px">
+          <button class="btn btn-primary btn-large" onclick="showContactSuccess()">
+            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+          </button>
+        </div>
+      </div>
+      <div class="contact-success hidden" id="contactSuccess">
+        <i class="fas fa-check-circle"></i>
+        <h3>Mensagem Enviada!</h3>
+        <p>Retornaremos em até 24 horas. Obrigado pelo contato!</p>
+        <button class="btn btn-primary" onclick="showContact()">
+          <i class="fas fa-redo"></i> Nova Mensagem
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo"><i class="fas fa-scissors"></i>Barber<span>King</span></div>
+        <p>Tradição, estilo e excelência desde 1986. O seu espaço de cuidado masculino em Brasília.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#">Corte Clássico</a></li>
+          <li><a href="#">Barba Completa</a></li>
+          <li><a href="#">Pacote Royal</a></li>
+          <li><a href="#">Hidratação Capilar</a></li>
+          <li><a href="#">Coloração</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Links Úteis</h4>
+        <ul>
+          <li><a href="#">Sobre Nós</a></li>
+          <li><a href="#">Nossa Equipe</a></li>
+          <li><a href="#">Agendar</a></li>
+          <li><a href="#">Galeria</a></li>
+          <li><a href="#">Carreiras</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i><span>Sindicato dos Contadores do Distrito Federal, Setor Comercial Sul Q. 6 Bloco A Edifício Arnaldo Villares</span></li>
+          <li><i class="fas fa-phone"></i><span>(61) 3333-4444</span></li>
+          <li><i class="fab fa-whatsapp"></i><span>(61) 99999-4444</span></li>
+          <li><i class="fas fa-envelope"></i><span>contato@barberking.com.br</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 1986 BarberKing · Todos os direitos reservados · Feito com arte em Brasília</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== WHATSAPP FLUTUANTE ===================== -->
+<a class="whatsapp-float" href="#" id="waFloat">
+  <i class="fab fa-whatsapp"></i>
+  <span class="whatsapp-tooltip">Fale Conosco</span>
+</a>
+
+<div class="whatsapp-chat" id="waChat">
+  <div class="chat-header">
+    <div class="chat-header-info">
+      <div class="chat-avatar"><i class="fas fa-scissors"></i></div>
+      <div>
+        <h4>Maise de la Barbe</h4>
+        <span class="chat-status">● Online agora</span>
+      </div>
+    </div>
+    <button class="chat-close" id="chatClose"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="chat-body">
+    <div class="chat-message bot">
+      Olá! 👋 Bem-vindo ao <strong>Maise de la Barbe</strong>. Como posso ajudar você?
+    </div>
+    <div class="chat-quick-actions">
+      <button class="quick-btn" data-message="quero agendar um horário">📅 Quero agendar um horário</button>
+      <button class="quick-btn" data-message="quero ver serviços e preços">✂️ Ver serviços e preços</button>
+      <button class="quick-btn" data-message="quero saber o endereço e horários">📍 Endereço e horários</button>
+    </div>
+  </div>
+  <div class="chat-footer">
+    <a href="https://wa.me/5511999994444" class="chat-send-btn" target="_blank">
+      <i class="fab fa-whatsapp"></i> Abrir no WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- ===================== SCRIPTS ===================== -->
+<script>
+// Header scroll
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Hamburger
+const hamburger = document.getElementById('hamburger');
+const navbar = document.getElementById('navbar');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navbar.classList.toggle('active');
+});
+navbar.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => { hamburger.classList.remove('active'); navbar.classList.remove('active'); });
+});
+
+// WhatsApp toggle
+const waFloat = document.getElementById('waFloat');
+const waChat = document.getElementById('waChat');
+const chatClose = document.getElementById('chatClose');
+const waSend = document.querySelector('.chat-send-btn');
+
+const whatsappNumber = '5511999994444';
+function updateWhatsAppLink(message) {
+  const encoded = encodeURIComponent(message);
+  waSend.href = `https://wa.me/${whatsappNumber}?text=${encoded}`;
+}
+
+waFloat.addEventListener('click', e => {
+  e.preventDefault();
+  waChat.classList.toggle('active');
+});
+chatClose.addEventListener('click', () => waChat.classList.remove('active'));
+
+document.querySelectorAll('.quick-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    const message = button.dataset.message || 'Olá!';
+    updateWhatsAppLink(`Olá! ${message}.`);
+    waChat.classList.add('active');
+    window.open(waSend.href, '_blank');
+  });
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal, .reveal-left').forEach(el => observer.observe(el));
+
+// Booking form toggle
+function showConfirmation() {
+  document.getElementById('bookingForm').classList.add('hidden');
+  document.getElementById('bookingConfirmation').classList.remove('hidden');
+}
+function showForm() {
+  document.getElementById('bookingForm').classList.remove('hidden');
+  document.getElementById('bookingConfirmation').classList.add('hidden');
+}
+function showContactSuccess() {
+  document.getElementById('contactForm').classList.add('hidden');
+  document.getElementById('contactSuccess').classList.remove('hidden');
+}
+function showContact() {
+  document.getElementById('contactForm').classList.remove('hidden');
+  document.getElementById('contactSuccess').classList.add('hidden');
+}
+</script>
+</body>
+</html>
